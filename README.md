@@ -11,6 +11,7 @@ Versioned repository automation for projects owned by `iamlordsandro`. This publ
 | [`pr-assignment.yml`](.github/workflows/pr-assignment.yml) | Assign the author and configured eligible users; skip bots. |
 | [`workflow-quality.yml`](.github/workflows/workflow-quality.yml) | Run actionlint and check local file targets in Markdown. |
 | [`release-please.yml`](.github/workflows/release-please.yml) | Run Release Please with the caller's manifest, optional auto-merge, and release outputs. |
+| [`publish-product-image.yml`](.github/workflows/publish-product-image.yml) | Publish a tested static site or application image for ARM64 and promote the current default branch head on GHCR. See the [product caller guide](docs/STATIC_PRODUCT_IMAGE.md). |
 
 ## Final commits on main
 
