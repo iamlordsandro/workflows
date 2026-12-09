@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/iamlordsandro/workflows/compare/v1.2.0...v1.3.0) (2026-12-09)
+
+
+### Features
+
+* publish tested static product images to GHCR ([#11](https://github.com/iamlordsandro/workflows/issues/11)) ([7a95899](https://github.com/iamlordsandro/workflows/commit/7a9589959186329dfe5d8762cdff4a8e3895449d))
+
 ## [1.2.0](https://github.com/iamlordsandro/workflows/compare/v1.1.2...v1.2.0) (2026-11-27)
 
 
