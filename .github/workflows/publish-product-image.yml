@@ -76,7 +76,7 @@ jobs:
             -e DATABASE_URL=postgresql://product_app@127.0.0.1/product -e PUBLIC_ORIGIN=https://example.test "$image")
           trap 'docker rm -f "$container" >/dev/null' EXIT
           url="http://$(docker port "$container" 8080/tcp)"
-          curl --fail --silent --show-error --retry 8 --retry-connrefused --retry-delay 1 "$url$probe"
+          bash provider/static-image/wait-for-http.sh "$url$probe"
           curl --fail --silent --show-error "$url/" > "$RUNNER_TEMP/served-index.html"
           test -s "$RUNNER_TEMP/served-index.html"
           printf 'image-id=%s\n' "$(docker image inspect --format '{{.Id}}' "$image")" >> "$GITHUB_OUTPUT"
