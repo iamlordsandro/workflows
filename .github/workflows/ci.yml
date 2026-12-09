@@ -20,7 +20,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Test the Scripts Embedded in the Reusable Workflows
-        run: node --test tests/*.test.cjs
+        run: |
+          node --test tests/*.test.cjs
+          python3 -B -m unittest discover -s static-image
   quality:
     name: Quality
     uses: ./.github/workflows/workflow-quality.yml
